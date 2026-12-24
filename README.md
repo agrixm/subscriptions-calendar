@@ -2,6 +2,8 @@
 
 A spiral-bound calendar for tracking subscription renewals, with a realistic page turn. Built with Next.js, React Three Fiber, Motion and Tailwind CSS.
 
+![Subscriptions Calendar showing January 2027 with renewal stickers and the upcoming list](docs/screenshot.png)
+
 ## Run it
 
 You need [Node.js](https://nodejs.org) 20.9.0 or newer.
